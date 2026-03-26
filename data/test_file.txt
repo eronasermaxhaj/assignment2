@@ -1,0 +1,5 @@
+Python is a versatile programming language.
+It is widely used in data science.
+Coding is fun!
+Automation simplifies repetitive tasks.
+AI is the future.
